@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_sortContainer</name>
+   <tag></tag>
+   <elementGuidId>d695b36a-28df-4156-96d8-acd432e521a8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//select[@data-test=&quot;product-sort-container&quot;]/option[${index}]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@data-test=&quot;product-sort-container&quot;]/option[${index}]</value>
+      <webElementGuid>2ce84d2f-27f5-4176-825a-497d77d3ee9b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

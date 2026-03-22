@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_sortContainer</name>
+   <tag></tag>
+   <elementGuidId>10d9c9fc-0928-432e-9bc4-259e3739931a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//select[@data-test=&quot;product-sort-container&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@data-test=&quot;product-sort-container&quot;]</value>
+      <webElementGuid>fcee5659-e902-4a01-9135-8162ed3165c7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

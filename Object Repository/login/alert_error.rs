@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>alert_error</name>
+   <tag></tag>
+   <elementGuidId>0752eb72-0af7-4f8d-a176-33f99eae03db</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id=&quot;login_button_container&quot;]/div/form/div[3]/h3</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id=&quot;login_button_container&quot;]/div/form/div[3]/h3</value>
+      <webElementGuid>a0353ae8-9da0-453e-ba0b-b3c55bd979ed</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
